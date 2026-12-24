@@ -413,18 +413,18 @@ async function cardProject(theme, p, seedIndex) {
 }
 
 async function cardLink(theme, link) {
-  const w = 320, h = 86;
-  let b = panel(w, h, theme, 14);
+  const w = 360, h = 118;
+  let b = panel(w, h, theme, 18);
   const icon = getIcon(link.type === "email" ? "Email" : link.label);
   const fill = theme.mode === "dark" ? "#E8EEF6" : "#1A2230";
-  const ic = 26, ix = 26, iy = (h - ic) / 2;
+  const ic = 38, ix = 34, iy = (h - ic) / 2;
   if (icon) {
     b += `<g transform="translate(${ix},${iy}) scale(${ic / 24})"><path d="${icon.path}" fill="${fill}"/></g>`;
   } else {
     b += `<g transform="translate(${ix},${iy}) scale(${ic / 24})"><path d="${fallbackIconPath(link.type)}" fill="none" stroke="${fill}" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></g>`;
   }
-  b += text({ x: 70, y: h / 2 + 5, s: link.label, size: 17, fill: theme.text, weight: 700 });
-  b += sq({ x: w - 34, y: h / 2 - 8, size: 16, fill: theme.accent, rx: 3, delay: 0.3 });
+  b += text({ x: 90, y: h / 2 + 7, s: link.label, size: 23, fill: theme.text, weight: 700 });
+  b += sq({ x: w - 42, y: h / 2 - 10, size: 20, fill: theme.accent, rx: 4, delay: 0.3 });
   const ff = await fontFaces(link.label);
   return svg({ w, h, body: b, cycle: 11, fontFace: ff, title: link.label });
 }
@@ -485,6 +485,7 @@ const linkPic = (href, name, alt, width) => `<a href="${escapeXml(href)}">${pic(
 
 let md = `<div align="center">\n\n`;
 md += pic("header", `${cfg.header.name} — ${cfg.header.role}`, "100%") + `\n\n`;
+md += cfg.links.map((l, i) => linkPic(l.url, `link-${i + 1}`, l.label, "23%")).join(" ") + `\n\n`;
 md += pic("about", "About me as a git log", "100%") + `\n\n`;
 md += pic("stack", "Tech stack", "100%") + `\n\n`;
 md += pic("stats", "GitHub stats", "49%") + " " + pic("languages", "Top languages", "49%") + `\n\n`;
@@ -496,7 +497,6 @@ for (let i = 0; i < cfg.projects.length; i += 2) {
   if (bPrj) row += " " + linkPic(bPrj.url, `project-${i + 2}`, bPrj.name, "49%");
   md += row + `\n\n`;
 }
-md += cfg.links.map((l, i) => linkPic(l.url, `link-${i + 1}`, l.label, "23%")).join(" ") + `\n\n`;
 md += pic("footer", "git push origin main", "100%") + `\n\n`;
 md += `</div>\n\n<!-- Cards generated from profile/ by profile/render.mjs. Edit profile/config.json and run the workflow. -->\n`;
 

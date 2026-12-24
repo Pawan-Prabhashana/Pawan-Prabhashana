@@ -15,14 +15,17 @@ const uri = (name, mode) =>
   readFileSync(join(cardsDir, `${name}-${mode}.svg`)).toString("base64");
 
 const img = (name, mode, width, alt, href) => {
-  const el = `<img src="${uri(name, mode)}" style="width:${width};height:auto;display:block" alt="${alt}">`;
-  return href ? `<a href="${href}" target="_blank" rel="noopener">${el}</a>` : el;
+  if (href)
+    return `<a href="${href}" target="_blank" rel="noopener" style="width:${width};line-height:0">` +
+      `<img src="${uri(name, mode)}" style="width:100%;height:auto;display:block" alt="${alt}"></a>`;
+  return `<img src="${uri(name, mode)}" style="width:${width};height:auto;display:block" alt="${alt}">`;
 };
 
 function column(mode) {
   const row = (inner) => `<div class="row">${inner}</div>`;
   let h = "";
   h += row(img("header", mode, "100%", "header"));
+  h += row(cfg.links.map((l, i) => img(`link-${i + 1}`, mode, "23%", l.label, l.url)).join(""));
   h += row(img("about", mode, "100%", "about"));
   h += row(img("stack", mode, "100%", "stack"));
   h += row(img("stats", mode, "49%", "stats") + img("languages", mode, "49%", "languages"));
@@ -33,7 +36,6 @@ function column(mode) {
     if (cfg.projects[i + 1]) r += img(`project-${i + 2}`, mode, "49%", cfg.projects[i + 1].name, cfg.projects[i + 1].url);
     h += row(r);
   }
-  h += row(cfg.links.map((l, i) => img(`link-${i + 1}`, mode, "23%", l.label, l.url)).join(""));
   h += row(img("footer", mode, "100%", "footer"));
   return h;
 }
