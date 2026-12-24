@@ -49,30 +49,57 @@ class Pawan:
 **Languages**
 
 ![Python](https://img.shields.io/badge/Python-2F81F7?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-2F81F7?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-2F81F7?style=for-the-badge&logo=javascript&logoColor=white)
 ![C](https://img.shields.io/badge/C-2F81F7?style=for-the-badge&logo=c&logoColor=white)
 ![R](https://img.shields.io/badge/R-2F81F7?style=for-the-badge&logo=r&logoColor=white)
 ![Julia](https://img.shields.io/badge/Julia-2F81F7?style=for-the-badge&logo=julia&logoColor=white)
 
-**Machine Learning & Deep Learning**
+**Machine Learning & Data**
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2F81F7?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2F81F7?style=for-the-badge&logo=pytorch&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-2F81F7?style=for-the-badge&logo=keras&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-2F81F7?style=for-the-badge&logo=scikitlearn&logoColor=white)
-
-**Data & MLOps**
-
+![OpenCV](https://img.shields.io/badge/OpenCV-2F81F7?style=for-the-badge&logo=opencv&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-2F81F7?style=for-the-badge&logo=apachespark&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-2F81F7?style=for-the-badge&logo=numpy&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-2F81F7?style=for-the-badge&logo=pandas&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-2F81F7?style=for-the-badge&logo=plotly&logoColor=white)
+
+**AI Agents & LLMs**
+
+![LangChain](https://img.shields.io/badge/LangChain-2F81F7?style=for-the-badge&logo=langchain&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-2F81F7?style=for-the-badge&logo=ollama&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-2F81F7?style=for-the-badge&logo=huggingface&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-2F81F7?style=for-the-badge&logo=openai&logoColor=white)
+
+**Backend & Full-Stack**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-2F81F7?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-2F81F7?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-2F81F7?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-2F81F7?style=for-the-badge&logo=react&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-2F81F7?style=for-the-badge&logo=expo&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-2F81F7?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+**MLOps & Data Infrastructure**
+
+![Docker](https://img.shields.io/badge/Docker-2F81F7?style=for-the-badge&logo=docker&logoColor=white)
 ![MLflow](https://img.shields.io/badge/MLflow-2F81F7?style=for-the-badge&logo=mlflow&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-2F81F7?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-2F81F7?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-2F81F7?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2F81F7?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**Cloud & Tools**
+**Databases, Cloud & Tools**
 
+![MongoDB](https://img.shields.io/badge/MongoDB-2F81F7?style=for-the-badge&logo=mongodb&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-2F81F7?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-2F81F7?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-2F81F7?style=for-the-badge&logo=mongodb&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-2F81F7?style=for-the-badge&logo=vercel&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-2F81F7?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-2F81F7?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
 
