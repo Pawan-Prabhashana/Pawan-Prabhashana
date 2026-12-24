@@ -1,0 +1,73 @@
+{
+  "username": "Pawan-Prabhashana",
+  "header": {
+    "name": "PAWAN",
+    "role": "AI engineer building agentic systems and full-stack tools",
+    "location": "Ratnapura, Sri Lanka"
+  },
+  "about": [
+    { "message": "building Wegaya, a from-scratch LLM inference engine for Sinhala", "date": "2026-12" },
+    { "message": "learning LLM serving internals and multi-agent orchestration", "date": "2026-12" },
+    { "message": "shipped EQUA-RESPONSE, an AI disaster-response platform", "date": "2026-11" },
+    { "message": "started BSc Data Science at University of Plymouth (NSBM)", "date": "2024-09" }
+  ],
+  "stack": [
+    "Python", "TypeScript", "PyTorch", "TensorFlow", "scikit-learn", "FastAPI",
+    "Next.js", "React", "LangChain", "Docker", "MLflow", "Kafka",
+    "PostgreSQL", "MongoDB", "Git", "Linux"
+  ],
+  "projects": [
+    {
+      "name": "equa-response",
+      "url": "https://github.com/Pawan-Prabhashana/equa-response",
+      "description": "Disaster-response platform with multi-criteria scoring and seeded Monte Carlo simulation.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "FastAPI", "Simulation"]
+    },
+    {
+      "name": "ProjectPilot",
+      "url": "https://github.com/Pawan-Prabhashana/ProjectPilot",
+      "description": "Full-stack project management platform built to be production ready.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "Full-Stack", "SaaS"]
+    },
+    {
+      "name": "LinkAble-Vision",
+      "url": "https://github.com/Pawan-Prabhashana/LinkAble-Vision",
+      "description": "Blind-navigation app with real-time object detection and voice guidance.",
+      "language": "TypeScript",
+      "tags": ["React Native", "YOLO", "FastAPI"]
+    },
+    {
+      "name": "wegaya",
+      "url": "https://github.com/Pawan-Prabhashana/wegaya",
+      "description": "From-scratch LLM inference engine to serve Sinhala as fast as English.",
+      "language": "Python",
+      "tags": ["LLM", "Inference", "Sinhala"]
+    }
+  ],
+  "links": [
+    { "type": "github", "label": "GitHub", "url": "https://github.com/Pawan-Prabhashana" },
+    { "type": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/pawan-prabhashana-386314299/" },
+    { "type": "medium", "label": "Medium", "url": "https://medium.com/@pawanprabhashana" },
+    { "type": "email", "label": "Email", "url": "mailto:your-email@example.com" }
+  ],
+  "colors": {
+    "accent": "#2F81F7",
+    "light": {
+      "card": "#EEF4FC",
+      "border": "#D4E2F5",
+      "text": "#0B1420",
+      "secondary": "#5A6B82",
+      "squares": ["#DCE7F5", "#BBD3F2", "#7FB0F0", "#2F81F7", "#0B4FB8"]
+    },
+    "dark": {
+      "card": "#0A0F1A",
+      "border": "#1A2435",
+      "text": "#EEF4FC",
+      "secondary": "#8BA0BD",
+      "squares": ["#0F1726", "#16305A", "#1E5BB8", "#2F81F7", "#5AA6FF"]
+    }
+  },
+  "font": "JetBrains Mono"
+}
