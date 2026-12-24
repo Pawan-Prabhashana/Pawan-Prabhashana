@@ -1,26 +1,114 @@
-<h1 align="center"> Hi there 👋, I'm <a href="https://www.linkedin.com/in/pawan-prabhashana-386314299/">Pawan Prabhashana!</a></h1>
-<h3 align="center"> An AI and ML enthusiast passionate about exploring data-driven solutions, building intelligent models, and staying curious about the latest advancements in technology 🚀</h3>
+<!-- ===================== HEADER ===================== -->
+<div align="center">
 
-# 💫 About Me:
-💻 Data Science & Al Enthusiast<br>📚 Data Science undergraduate at NSBM Green University affiliated with Plymouth University, UK.<br>💭 I’m currently learning AI/ML<br>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:2F81F7&height=200&section=header&text=Pawan%20Prabhashana&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%C2%B7%20Machine%20Learning%20%C2%B7%20Data%20Science&descAlignY=58&descSize=18&descColor=C9D1D9" width="100%" />
 
+<a href="https://github.com/Pawan-Prabhashana">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=640&lines=AI+%26+ML+Enthusiast;Data+Science+Undergraduate;Building+intelligent%2C+data-driven+systems;Turning+raw+data+into+decisions" alt="Typing SVG" />
+</a>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/pawan-prabhashana-386314299) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@@pawanprabhashana) 
+<br/>
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Julia](https://img.shields.io/badge/-Julia-9558B2?style=for-the-badge&logo=julia&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Pawan-Prabhashana&theme=radical&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Pawan-Prabhashana&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Pawan-Prabhashana&theme=radical&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<a href="https://www.linkedin.com/in/pawan-prabhashana-386314299/">
+  <img src="https://img.shields.io/badge/LinkedIn-2F81F7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://medium.com/@pawanprabhashana">
+  <img src="https://img.shields.io/badge/Medium-2F81F7?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=Pawan-Prabhashana&color=2F81F7&style=for-the-badge&label=Profile+Views" alt="Profile Views" />
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Pawan-Prabhashana&limit=5&theme=radical&combine_all_yearly_contributions=true)
+</div>
 
----
-**Visitors Count**
+<!-- ===================== ABOUT ===================== -->
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="26"> &nbsp;About Me
 
-![VisitorCount](https://profile-counter.glitch.me/{pawan-prabhashana}/count.svg)
+```python
+class Pawan:
+    def __init__(self):
+        self.name = "Pawan Prabhashana"
+        self.role = "Data Science Undergraduate"
+        self.university = "NSBM Green University (University of Plymouth, UK)"
+        self.location = "Sri Lanka"
+        self.focus = ["Machine Learning", "AI Agents", "Assistive Tech"]
+        self.currently_learning = "Applied AI / ML"
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+    def say_hi(self):
+        return "Thanks for stopping by, let's build something intelligent."
+```
+
+- Data Science undergraduate turning data into practical, intelligent systems
+- Interested in machine learning, AI agents, and AI for assistive technology
+- I write about AI and assistive technology in my newsletter, *Memory & Machine*
+- Always open to collaborating on meaningful data and ML projects
+
+<!-- ===================== TECH STACK ===================== -->
+## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="28"> &nbsp;Tech Stack
+
+<div align="center">
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-2F81F7?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-2F81F7?style=for-the-badge&logo=c&logoColor=white)
+![R](https://img.shields.io/badge/R-2F81F7?style=for-the-badge&logo=r&logoColor=white)
+![Julia](https://img.shields.io/badge/Julia-2F81F7?style=for-the-badge&logo=julia&logoColor=white)
+
+**Machine Learning & Deep Learning**
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-2F81F7?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-2F81F7?style=for-the-badge&logo=pytorch&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-2F81F7?style=for-the-badge&logo=keras&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-2F81F7?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+**Data & MLOps**
+
+![NumPy](https://img.shields.io/badge/NumPy-2F81F7?style=for-the-badge&logo=numpy&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-2F81F7?style=for-the-badge&logo=pandas&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-2F81F7?style=for-the-badge&logo=plotly&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-2F81F7?style=for-the-badge&logo=mlflow&logoColor=white)
+
+**Cloud & Tools**
+
+![AWS](https://img.shields.io/badge/AWS-2F81F7?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-2F81F7?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-2F81F7?style=for-the-badge&logo=mongodb&logoColor=white)
+![Git](https://img.shields.io/badge/Git-2F81F7?style=for-the-badge&logo=git&logoColor=white)
+
+</div>
+
+<!-- ===================== GITHUB STATS ===================== -->
+## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="24"> &nbsp;GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Pawan-Prabhashana&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=2F81F7&icon_color=58A6FF&text_color=C9D1D9" alt="GitHub Stats" />
+<img height="170" src="https://streak-stats.demolab.com?user=Pawan-Prabhashana&hide_border=true&background=0D1117&stroke=2F81F7&ring=2F81F7&fire=58A6FF&currStreakLabel=2F81F7&sideLabels=C9D1D9&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&dayLabels=C9D1D9&excludeDaysLabel=8B949E" alt="GitHub Streak" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pawan-Prabhashana&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=2F81F7&text_color=C9D1D9" alt="Top Languages" />
+
+</div>
+
+<!-- ===================== ACTIVITY GRAPH ===================== -->
+## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="24"> &nbsp;Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pawan-Prabhashana&bg_color=0D1117&color=58A6FF&line=2F81F7&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph" />
+
+</div>
+
+<!-- ===================== TROPHIES ===================== -->
+## <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="24"> &nbsp;Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Pawan-Prabhashana&theme=nord&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="Trophies" />
+
+</div>
+
+<!-- ===================== FOOTER ===================== -->
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,50:1F6FEB,100:0D1117&height=120&section=footer" width="100%" />
+
+</div>
