@@ -88,12 +88,16 @@ class Pawan:
 
 </div>
 
-<!-- ===================== ACTIVITY GRAPH ===================== -->
+<!-- ===================== CONTRIBUTION SNAKE ===================== -->
 ## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="24"> &nbsp;Contribution Graph
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pawan-Prabhashana&bg_color=0D1117&color=58A6FF&line=2F81F7&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pawan-Prabhashana/Pawan-Prabhashana/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pawan-Prabhashana/Pawan-Prabhashana/output/github-snake.svg" />
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Pawan-Prabhashana/Pawan-Prabhashana/output/github-snake.svg" width="100%" />
+</picture>
 
 </div>
 
