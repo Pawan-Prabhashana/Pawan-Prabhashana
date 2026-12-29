@@ -83,6 +83,8 @@ function computeStreak(calendar) {
 // level 0..4 for a day count, relative to the calendar's own max
 const maxCount = Math.max(1, ...data.calendar.map((d) => d.count));
 const levelOf = (c) => (c <= 0 ? 0 : Math.min(4, Math.ceil((c / maxCount) * 4)));
+// Prefer GitHub's own contribution level when present (matches the real graph exactly).
+const dayLevel = (d) => (d.level != null ? d.level : levelOf(d.count));
 
 // ---------- theme ----------
 function buildTheme(mode) {
@@ -319,32 +321,34 @@ async function cardLanguages(theme) {
 async function cardStreak(theme) {
   const w = FULL, h = 320;
   let b = panel(w, h, theme);
-  b += text({ x: 34, y: 44, s: "contribution streak", size: 18, fill: theme.secondary, weight: 700 });
+  b += text({ x: 34, y: 44, s: "contributions", size: 18, fill: theme.secondary, weight: 700 });
   if (isSample) b += sampleTag(w, theme);
 
-  // full-year calendar
+  // full-year calendar, each day coloured by its real contribution level (like GitHub)
   const weeks = Math.ceil(data.calendar.length / 7);
-  const cell = 13, gap = 3, gx = 34, gy = 72;
-  const longestSet = new Set();
-  if (data.streak.longest.start) {
-    let inRun = false;
-    for (const d of data.calendar) {
-      if (d.date === data.streak.longest.start) inRun = true;
-      if (inRun) longestSet.add(d.date);
-      if (d.date === data.streak.longest.end) inRun = false;
+  const cell = 13, gap = 3, gx = 58, gy = 94;
+  const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+  // month labels across the top
+  let lastMonth = -1;
+  for (let wk = 0; wk < weeks; wk++) {
+    const d = data.calendar[wk * 7];
+    if (!d) continue;
+    const m = new Date(d.date + "T00:00:00Z").getUTCMonth();
+    if (m !== lastMonth) {
+      lastMonth = m;
+      b += text({ x: gx + wk * (cell + gap), y: gy - 10, s: MONTHS[m], size: 11, fill: theme.secondary, weight: 600 });
     }
   }
+  // weekday labels
+  [["Mon", 1], ["Wed", 3], ["Fri", 5]].forEach(([lab, row]) =>
+    b += text({ x: 30, y: gy + row * (cell + gap) + cell - 2, s: lab, size: 10, fill: theme.secondary, anchor: "end" }));
+
+  // the grid
   data.calendar.forEach((d, i) => {
     const wk = Math.floor(i / 7), wd = i % 7;
     const x = gx + wk * (cell + gap), y = gy + wd * (cell + gap);
-    const lvl = levelOf(d.count);
-    if (longestSet.has(d.date)) {
-      // light up the longest streak, one day at a time
-      const order = [...longestSet].indexOf(d.date);
-      b += sq({ x, y, size: cell, fill: theme.accent, rx: 2.5, delay: 0.4 + order * 0.14 });
-    } else {
-      b += rect({ x, y, w: cell, h: cell, rx: 2.5, fill: theme.sq[lvl] });
-    }
+    b += sq({ x, y, size: cell, fill: theme.sq[dayLevel(d)], rx: 2.5, delay: 0.3 + (wk / weeks) * 3.2 });
   });
 
   // side stats
@@ -360,8 +364,8 @@ async function cardStreak(theme) {
   stat(gy + 168, `${data.streak.longest.days} days`, "longest streak",
     data.streak.longest.start ? `${niceDate(data.streak.longest.start)} - ${niceDate(data.streak.longest.end)}` : "");
 
-  const ff = await fontFaces("contribution streak sample data daysinceongst0123456789,.-JanFebMarAprMayJunJulAugSepOctNovDec thisyear");
-  return svg({ w, h, body: b, cycle: 13, fontFace: ff, title: "Contribution streak" });
+  const ff = await fontFaces("contributions sample data current longest streak days since this year MonWedFri 0123456789,.- JanFebMarAprMayJunJulAugSepOctNovDec");
+  return svg({ w, h, body: b, cycle: 13, fontFace: ff, title: "Contribution graph" });
 }
 
 async function cardProjectsHeading(theme) {

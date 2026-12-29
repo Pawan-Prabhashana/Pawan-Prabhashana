@@ -38,7 +38,7 @@ query($login:String!){
       restrictedContributionsCount
       contributionCalendar{
         totalContributions
-        weeks{ contributionDays{ date contributionCount } }
+        weeks{ contributionDays{ date contributionCount contributionLevel } }
       }
     }
   }
@@ -60,11 +60,12 @@ async function run() {
   const u = json.data.user;
   if (!u) throw new Error(`User not found: ${login}`);
 
-  // calendar
+  // calendar, with GitHub's own per-day contribution level (0..4)
+  const LVL = { NONE: 0, FIRST_QUARTILE: 1, SECOND_QUARTILE: 2, THIRD_QUARTILE: 3, FOURTH_QUARTILE: 4 };
   const calendar = [];
   for (const w of u.contributionsCollection.contributionCalendar.weeks)
     for (const d of w.contributionDays)
-      calendar.push({ date: d.date, count: d.contributionCount });
+      calendar.push({ date: d.date, count: d.contributionCount, level: LVL[d.contributionLevel] ?? 0 });
 
   // languages aggregated across repos
   const langMap = new Map();
