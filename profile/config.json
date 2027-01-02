@@ -50,7 +50,7 @@
     { "type": "github", "label": "GitHub", "url": "https://github.com/Pawan-Prabhashana" },
     { "type": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/pawan-prabhashana-386314299/" },
     { "type": "medium", "label": "Medium", "url": "https://medium.com/@pawanprabhashana" },
-    { "type": "email", "label": "Email", "url": "mailto:pawaprabhashana11@gmail.com" }
+    { "type": "email", "label": "Email", "url": "mailto:pawanprabhashana11@gmail.com" }
   ],
   "colors": {
     "accent": "#2F81F7",
